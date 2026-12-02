@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brynn Reed, Design Engineer</title>
+  <meta name="description" content="Brynn Reed builds interactive prototypes, tests them with real people, and brings AI into products where it helps.">
+  <meta name="theme-color" content="#10162b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <div class="layout">
+    <!-- Fixed left column -->
+    <header class="side">
+      <div>
+        <h1 class="name"><a href="#">Brynn Reed</a></h1>
+        <p class="role">Design engineer</p>
+        <p class="tagline">I build interfaces you can click on, then watch real people use them.</p>
+
+        <nav class="toc" aria-label="Sections">
+          <a href="#about"><span class="bar"></span>About</a>
+          <a href="#experience"><span class="bar"></span>Experience</a>
+          <a href="#work"><span class="bar"></span>Case studies</a>
+          <a href="#projects"><span class="bar"></span>Projects</a>
+        </nav>
+      </div>
+
+      <ul class="socials" aria-label="Links">
+        <li><a href="mailto:bereed2@ncsu.edu">Email</a></li>
+        <!-- Replace with your real profile URLs -->
+        <li><a href="https://www.linkedin.com/in/brynnreed">LinkedIn</a></li>
+        <!--<li><a href="https://github.com/YOUR-GITHUB">GitHub</a></li> -->
+        <li><a href="resume.pdf">Resume</a></li>
+      </ul>
+    </header>
+
+    <!-- Scrolling right column -->
+    <main id="content" class="main">
+
+      <section id="about" class="block" aria-label="About">
+        <h2 class="mobile-title">About</h2>
+        <p class="hello">Hi, I'm Brynn.</p>
+        <p>I'm a front-end developer who thinks like a designer. My favorite part of any project is the moment an idea stops being a slide and becomes something you can actually click, and then watching someone use it for the first time.</p>
+        <p>I studied Computer Science at <strong>NC State</strong>, with a focus on AI, human-computer interaction and web development. For my senior project I built the React front end for <strong>TuffyBot</strong>, an AI advising assistant, and ran user testing with students to shape it.</p>
+        <p>Today I'm an engineer at <strong>Nissan Technical Center North America</strong>, building internal tools and dashboards that save engineering teams from manual work. Before that I interned there, using vision-language models to analyze vehicle research videos.</p>
+        <p>I'm most excited about the space where design, front-end engineering and AI meet: prototypes that help teams learn fast, and tools that make other people's work easier.</p>
+        <!-- Add a line about life outside work here: hobbies, Prague, anything that makes it you. -->
+      </section>
+
+      <section>
+        <h2 class="mobile-title">Education</h2>
+        <ol class="list">
+          <li class="row">
+            <p class="when">Graduated May 2026</p>
+            <div>
+              <h3>B.S. Computer Science, NC State University</h3>
+              <p>Coursework in Human-Computer Interaction, App and Web Development, Senior Design, and Software Product Management.</p>
+              <p>Computer Science Ambassador. Studied abroad in Prague.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="experience" class="block" aria-label="Experience">
+        <h2 class="mobile-title">Experience</h2>
+        <ol class="list">
+          <li class="row">
+            <p class="when">2026 – Now</p>
+            <div>
+              <h3>Engineer 1 at Nissan Technical Center North America</h3>
+              <p>Build internal tools and dashboards that automate manual work and let engineering teams explore and track vehicle telematics data. Wrote the process guides used to train teammates on building them.</p>
+              <ul class="tags"><li>Python</li><li>SQL</li><li>Snowflake</li><li>Dashboards</li></ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">2025</p>
+            <div>
+              <h3>Data Science Intern at Nissan Technical Center North America</h3>
+              <p>Built AI video analysis tools with open-source vision-language models to measure time-on-task in vehicle clinic studies, and shared findings that changed how the UX research team sets up clinics. Compared 4 models for crash test images and reached 92% detection accuracy.</p>
+              <ul class="tags"><li>Florence</li><li>Qwen 2.5</li><li>SageMaker</li><li>Prompt engineering</li></ul>
+            </div>
+          </li>
+        </ol>
+        <p class="more"><a href="resume.pdf">View full résumé</a></p>
+      </section>
+
+      <section id="work" class="block" aria-label="Case studies">
+        <h2 class="mobile-title">Case studies</h2>
+
+        <!-- TuffyBot: live prototype -->
+        <article class="case">
+          <div class="case-visual">
+            <div class="tb" aria-label="Clickable TuffyBot prototype">
+              <div class="tb-top"><span class="dot"></span>TuffyBot <em>degree-audit.pdf parsed</em></div>
+              <div class="tb-chat" id="tb-chat" aria-live="polite">
+                <div class="msg bot">Hi! I read your degree audit. What do you want to know?</div>
+              </div>
+              <div class="tb-ask" id="tb-ask">
+                <button type="button" data-q="0">What do I still need?</button>
+                <button type="button" data-q="1">Can I add a minor?</button>
+              </div>
+            </div>
+            <p class="caption">Try it. Sample answers, not real advising.</p>
+          </div>
+          <div class="case-body">
+            <p class="kind">AI product, front end, user testing</p>
+            <h3>Making academic advising answerable in one place</h3>
+            <p>NC State students piece together advising answers from dozens of university pages. TuffyBot lets them upload a degree audit, pick a major, and just ask.</p>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="detail">
+                <h4>What I built</h4>
+                <p>The React front end: PDF upload, major and minor selection, and the chat. Answers render as formatted text with inline links to the official advising pages, so students can verify every answer instead of trusting the AI blindly.</p>
+                <h4>What user testing changed</h4>
+                <p>I ran sessions with NC State students working through real advising tasks, then reworked the upload flow and the layout of answers around where they got stuck.</p>
+                <h4>Under the hood</h4>
+                <p>A Node.js/Express API in front of a self-hosted Llama 3.1 model, with search over 7,000+ university pages, all running in Docker Compose.</p>
+              </div>
+            </details>
+            <ul class="tags"><li>React</li><li>JavaScript</li><li>Node.js</li><li>Docker</li><li>LLMs</li></ul>
+          </div>
+        </article>
+
+        <!-- KitchenSync -->
+        <article class="case">
+          <div class="case-visual">
+            <div class="art art-pantry" aria-hidden="true">
+              <div class="chips"><i class="on">Eggs</i><i class="on">Cheese</i><i>Spinach</i><i class="on">Bread</i><i class="on">Butter</i></div>
+              <div class="card ok"><b>Grilled cheese</b><span>Ready to make</span></div>
+              <div class="card"><b>Spinach omelet</b><span>Missing: spinach</span></div>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="kind">Progressive web app, full stack</p>
+            <h3>Answering "what can I cook tonight?"</h3>
+            <p>KitchenSync tracks your pantry and shows which recipes you can make right now, updating live as ingredients come and go.</p>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="detail">
+                <h4>What I built</h4>
+                <p>A mobile-first, responsive PWA with an API-driven front end and no hard-coded data, plus a REST API for recipes, ingredients, appliances and pantries.</p>
+                <h4>The key idea</h4>
+                <p>"Makeability" logic compares each recipe against what's in your pantry, so the most useful answer is always at the top.</p>
+                <h4>Under the hood</h4>
+                <p>Node.js, Express and SQL in Docker, with JWT login, protected routes and per-user access.</p>
+              </div>
+            </details>
+            <ul class="tags"><li>JavaScript</li><li>HTML/CSS</li><li>Node.js</li><li>SQL</li><li>PWA</li></ul>
+          </div>
+        </article>
+
+        <!-- Navigating Gray -->
+        <article class="case">
+          <div class="case-visual">
+            <div class="art art-wire" aria-hidden="true">
+              <div class="screen"><span class="w60"></span><span class="w90"></span><span class="w40 box"></span><span class="w80"></span></div>
+              <div class="screen v2"><span class="w50"></span><span class="w90 box"></span><span class="w70"></span><span class="btnish"></span></div>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="kind">UX redesign in Figma</p>
+            <h3>Redesigning an app so clients understand it the first time</h3>
+            <p>I redesigned Navigating Gray's client-facing app to make it easier to use and understand.</p>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="detail">
+                <h4>Process</h4>
+                <p>I wireframed the key screens in Figma, put them in front of users, and revised based on where people got confused, then tested again.</p>
+              </div>
+            </details>
+            <ul class="tags"><li>Figma</li><li>Wireframing</li><li>User testing</li></ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="projects" class="block" aria-label="Projects">
+        <h2 class="mobile-title">Projects</h2>
+        <p class="intro">Things I've built, with links to try them or read the code.</p>
+        <ul class="projects" id="project-list"></ul>
+      </section>
+
+      <footer class="foot">
+        <p class="cta">Want to build something together? <a href="mailto:bereed2@ncsu.edu">bereed2@ncsu.edu</a></p>
+        <p>© 2026 Brynn Reed</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
